@@ -14,8 +14,8 @@ Bot には `Guilds` と `GuildVoiceStates` の intent が必要。
 ## 実行
 
 ```bash
-yarn install
-yarn compile
+pnpm install
+pnpm compile
 node dist/main.js --userId <ユーザー ID>
 ```
 
@@ -23,6 +23,6 @@ node dist/main.js --userId <ユーザー ID>
 
 ## 開発
 
-- `yarn dev --userId <ユーザー ID>`: ts-node-dev で実行する。この場合は設定ファイルを `src/` 直下に置く。`src/tokens.json` と `src/targetServers.json` は `.gitignore` の対象で、コミットされない。
-- `yarn lint`: Prettier、ESLint、tsc による検査を行う。
-- `yarn fix`: Prettier と ESLint の自動修正を行う。
+- `pnpm dev --userId <ユーザー ID>`: ts-node-dev で実行する。この場合は設定ファイルを `src/` 直下に置く。`src/tokens.json` と `src/targetServers.json` は `.gitignore` の対象で、コミットされない。
+- `pnpm lint`: Prettier、ESLint、tsc による検査を行う。
+- `pnpm fix`: Prettier と ESLint の自動修正を行う。
