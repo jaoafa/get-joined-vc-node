@@ -40,7 +40,7 @@ function getJoinedVC(token: string, userId: string): Promise<VoiceState[]> {
 }
 
 ;(async () => {
-  const argv = yargs
+  const argv = yargs(process.argv.slice(2))
     .option('userId', {
       demandOption: true,
     })
