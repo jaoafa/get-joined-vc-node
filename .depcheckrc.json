@@ -1,6 +1,5 @@
 {
   "ignores": [
-    "run-z",
     "eslint-config-standard",
     "eslint-plugin-import",
     "eslint-plugin-n",
