@@ -9,4 +9,4 @@
 
 ## 開発
 
-- パッケージマネージャーは Yarn v1。`yarn lint` で Prettier / ESLint / tsc を実行する。
+- パッケージマネージャーは pnpm。`pnpm lint` で Prettier / ESLint / tsc を実行する。
