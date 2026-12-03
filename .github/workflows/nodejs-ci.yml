@@ -17,5 +17,5 @@ jobs:
     name: Node CI
     uses: book000/templates/.github/workflows/reusable-nodejs-ci-pnpm.yml@master
     with:
-      # build スクリプトは --userId が必須の実行コマンドで、引数なしでは失敗するため CI から除外する
+      # build スクリプトは --userId と設定ファイル (tokens.json と targetServers.json) が必須の実行コマンドで、CI では成功しないため除外する
       disabled-jobs: build
