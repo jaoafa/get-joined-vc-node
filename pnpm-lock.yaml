@@ -195,8 +195,8 @@ importers:
         specifier: 17.0.35
         version: 17.0.35
       '@vercel/ncc':
-        specifier: 0.45.0
-        version: 0.45.0
+        specifier: 0.45.1
+        version: 0.45.1
       discord.js:
         specifier: 14.28.1
         version: 14.28.1
@@ -462,8 +462,8 @@ packages:
     resolution: {integrity: sha512-QVLZu3ZPQEE+HICQyAMZ2yLQhxf0meY/wx6Hx14YcTNj13JB3qHlX3lJ02L3fLGHgERRH71kvYDwiXIguT3AjQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@vercel/ncc@0.45.0':
-    resolution: {integrity: sha512-8zPi1yO2mHpoKTD+e+Bf0ZT3e+sWHSOyGapm9s7b5R0gxJi3CiFTqmeQiMEyu6ejrz2s09M8JkEoUaTWjBJPQQ==}
+  '@vercel/ncc@0.45.1':
+    resolution: {integrity: sha512-hLLY3cTTbbTWDp2s358gihg7ALksYsd+CmwEC1vweK78kL4M30VZg5Uwqw9y0LwZmF0Awtbt/7ZQI54gWja9Ug==}
     hasBin: true
 
   '@vladfrangu/async_event_emitter@2.4.6':
@@ -2008,7 +2008,7 @@ snapshots:
       '@typescript-eslint/types': 8.61.0
       eslint-visitor-keys: 5.0.1
 
-  '@vercel/ncc@0.45.0': {}
+  '@vercel/ncc@0.45.1': {}
 
   '@vladfrangu/async_event_emitter@2.4.6': {}
 
